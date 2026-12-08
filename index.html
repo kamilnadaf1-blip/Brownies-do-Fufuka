@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Brownies — Controle</title>
+<meta name="claude:search" content="Aplicativo de celular para controlar um negócio caseiro de brownies: lançar produção e vendas, ver estoque de brownies e embalagens, atualizar preço dos insumos e calcular custo, margem de contribuição e ponto de recuperação do investimento. Visual marrom e creme, com abas inferiores. Parecido com apps de ficha técnica e controle de estoque para confeitaria.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#5a3325">
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAADNklEQVR42u3dP1IUQRTA4WFqbkCkOUQScQHOgTEeSmLvwR008gAaeQcDE2RhatiZ7tf9+vuFWrVd0/sxf9bleXF/ezVJ5zbbAgEkgASQAJIAEkACSABJAAkgASSAJIAEkAASQBJAAkgACSABJAEkgASQAJIAUvmW2OV//P7jPdjfpw+XYwHiptB+1pe0oJNPUk1GMz2JT0ipANGT0tBMD0OtA6InsaGZHobaBURPekMzPQztKfiT6LvrjyVe9unnL6v3/RS2hXyhHdz4yqOtXugkFPaPqeV2cMvrj7x6BkB1jvCtVUZevQ9A62fLmj8fp2uNvHqJq5jvAwkgASSABJAEkAASQAJIAkgACSABJAEkgASQAJKmaQr/rYyj+nz33zyKb09+owigs+g8/0OMXMLO0bPxbzU6oC0+GAJor4zHLzfeZoAEUMTpx0kIIAEkgCSAlALQ/glI7/2I+eHr9wNX33OksavnOQNVnqIVsvpbq8SunucStvMIt5+Enp9+qu3v+uvHrp7nHqiCoVf1lN7lLa8cu/qBXdzfXh3+ojXns658SLiiZ9gO/39Yuv86xz8lLxihU60kXygjZqDHeAEktXEJM6m+96ewOZ+eyaT6EQCZVN/v3sYDMqk+xw7HADKpPtM+ewoTQAJIAAkgCSABJIAEkASQABJAAkgCSAAJIAEkASSABJAAEkASQAJIAAkgCSABJIBOGnlWvEn1PR1bm7PiTarv4whbnhVvUn3rx9n+rHiT6teqOale7+rwSfWewgSQABJAGjGT6gddPcMZyKT6vna1LUAm1fe7t/GATKrPscOTSfVDre4pTB7jBZAEkAASQAJIAEkACSABJIAkgASQABJAEkACSAAJIAkgASSABJBUBNDhY7DU7PviDCSAlA+Qq9gI16/JpPqhVu8M0Ap5k+orr17uglD2DBRoyKT6OrcTxS9hIYZMqq92M1pkUv1pZtdnunEOuIn2UJZST9WnMIby6an9GM9Qvn1eQo7NLVGaH9El9jhJ6v3Uvgx75OrvHkgASQAJIAEkgASQLRBAAkgACSAJIAEkgASQBJAAEkACSAJIAAkgASQBJIAEkDruLxm7ZEQeGXRdAAAAAElFTkSuQmCC">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAADNklEQVR42u3dP1IUQRTA4WFqbkCkOUQScQHOgTEeSmLvwR008gAaeQcDE2RhatiZ7tf9+vuFWrVd0/sxf9bleXF/ezVJ5zbbAgEkgASQAJIAEkACSABJAAkgASSAJIAEkAASQBJAAkgACSABJAEkgASQAJIAUvmW2OV//P7jPdjfpw+XYwHiptB+1pe0oJNPUk1GMz2JT0ipANGT0tBMD0OtA6InsaGZHobaBURPekMzPQztKfiT6LvrjyVe9unnL6v3/RS2hXyhHdz4yqOtXugkFPaPqeV2cMvrj7x6BkB1jvCtVUZevQ9A62fLmj8fp2uNvHqJq5jvAwkgASSABJAEkAASQAJIAkgACSABJAEkgASQAJKmaQr/rYyj+nz33zyKb09+owigs+g8/0OMXMLO0bPxbzU6oC0+GAJor4zHLzfeZoAEUMTpx0kIIAEkgCSAlALQ/glI7/2I+eHr9wNX33OksavnOQNVnqIVsvpbq8SunucStvMIt5+Enp9+qu3v+uvHrp7nHqiCoVf1lN7lLa8cu/qBXdzfXh3+ojXns658SLiiZ9gO/39Yuv86xz8lLxihU60kXygjZqDHeAEktXEJM6m+96ewOZ+eyaT6EQCZVN/v3sYDMqk+xw7HADKpPtM+ewoTQAJIAAkgCSABJIAEkASQABJAAkgCSAAJIAEkASSABJAAEkASQAJIAAkgCSABJIBOGnlWvEn1PR1bm7PiTarv4whbnhVvUn3rx9n+rHiT6teqOale7+rwSfWewgSQABJAGjGT6gddPcMZyKT6vna1LUAm1fe7t/GATKrPscOTSfVDre4pTB7jBZAEkAASQAJIAEkACSABJIAkgASQABJAEkACSAAJIAkgASSABJBUBNDhY7DU7PviDCSAlA+Qq9gI16/JpPqhVu8M0Ap5k+orr17uglD2DBRoyKT6OrcTxS9hIYZMqq92M1pkUv1pZtdnunEOuIn2UJZST9WnMIby6an9GM9Qvn1eQo7NLVGaH9El9jhJ6v3Uvgx75OrvHkgASQAJIAEkgASQLRBAAkgACSAJIAEkgASQBJAAEkACSAJIAAkgASQBJIAEkDruLxm7ZEQeGXRdAAAAAElFTkSuQmCC">
+<style>
+:root{--bg:#faf6f1;--card:#fff;--tx:#2b1d16;--mu:#7a675c;--ac:#5a3325;--ac2:#c9803f;--ok:#2e7d4f;--bad:#c0392b;--bd:#e8dfd6;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1411;--card:#2a1e19;--tx:#f3e9e1;--mu:#b5a196;--ac:#e0a77a;--ac2:#c9803f;--ok:#5fc08a;--bad:#ff7b6b;--bd:#41312a;--on:#1c1411;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c1411;--card:#2a1e19;--tx:#f3e9e1;--mu:#b5a196;--ac:#e0a77a;--ac2:#c9803f;--ok:#5fc08a;--bad:#ff7b6b;--bd:#41312a;--on:#1c1411;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:0 14px 90px}
+h1{font-size:22px;margin:16px 0 4px}h2{font-size:16px;margin:20px 0 8px;color:var(--ac)}
+.sub{color:var(--mu);font-size:13px;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px;margin:8px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.k{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:10px 12px}
+.k b{display:block;font-size:20px}.k span{font-size:12px;color:var(--mu)}
+.pos{color:var(--ok)}.neg{color:var(--bad)}
+.bar{height:10px;border-radius:6px;background:var(--bd);overflow:hidden;margin:6px 0}
+.bar i{display:block;height:100%;background:var(--ac2)}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:6px 0}
+.row label{flex:1;font-size:14px}
+input,select{font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:8px;width:100px;min-width:0}
+input.w{width:100%}
+.chips{display:flex;gap:6px;margin:8px 0}
+.chip{flex:1;padding:10px 4px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;font-size:14px}
+.chip.on{background:var(--ac);color:var(--on);border-color:var(--ac)}
+.btn{width:100%;padding:13px;border:0;border-radius:12px;background:var(--ac);color:var(--on);font:inherit;font-weight:600;margin-top:8px}
+.btn.s{width:auto;padding:8px 12px;margin:0;font-size:14px}
+.btn.alt{background:var(--ac2);color:#fff}
+.x{background:none;border:0;color:var(--bad);font-size:18px;padding:4px 8px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:right;padding:5px 3px;border-bottom:1px solid var(--bd)}th:first-child,td:first-child{text-align:left}
+details{margin:6px 0}summary{padding:8px 0;font-weight:600;cursor:pointer}
+.tag{font-size:11px;padding:2px 7px;border-radius:8px;background:var(--bd);color:var(--mu)}
+.alert{border-color:var(--bad)}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--bd);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{flex:1;border:0;background:none;color:var(--mu);font:inherit;font-size:11px;padding:8px 0}
+nav button span{display:block;font-size:20px}nav button.on{color:var(--ac);font-weight:700}
+textarea{width:100%;height:70px;font:12px monospace;background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:10px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<nav id="nav"></nav>
+<script>
+const K='brownies_v1',T={t:'Tradicional',n:'Ninho',b:'Brigadeiro'},KS=['t','n','b'];
+const mk=()=>({
+ing:[['farinha','Farinha de trigo',4,1000,'g'],['cacau','Chocolate em pó 50%',50,1000,'g'],['acucar','Açúcar',5,2000,'g'],['ovo','Ovos (50 g cada)',18,1500,'g'],['oleo','Óleo vegetal',7.5,900,'ml'],['meio','Chocolate meio amargo',5.5,80,'g'],['lpo','Leite em pó integral',40,1000,'g'],['creme','Creme de leite',3.5,200,'g'],['cond','Leite condensado',7,395,'g'],['sal','Sal',0,1000,'g']].map(a=>({id:a[0],n:a[1],p:a[2],q:a[3],u:a[4]})),
+rec:{m:{y:16,i:{ovo:220,acucar:340,oleo:160,cacau:130,meio:60,farinha:130,lpo:40,sal:3}},n:{y:16,i:{creme:200,cond:395,lpo:60}},b:{y:16,i:{creme:200,cond:395,cacau:30}}},
+pk:[{id:'cel',n:'Folha de celofane',p:28.12,q:500,s:500,min:50,per:{t:1,n:1,b:1}},{id:'eti',n:'Etiqueta adesiva',p:18.49,q:200,s:200,min:30,per:{t:1,n:1,b:1}},{id:'saco',n:'Saco de confeitar',p:11.53,q:100,s:100,min:10,per:{t:0,n:1,b:1}}],
+price:{t:6,n:8,b:8},tools:[{n:'Assadeira',v:21.48},{n:'Cortador',v:12}],mix:{t:40,n:30,b:30},prod:[],sales:[]});
+const ld=()=>{try{const s=localStorage.getItem(K);if(s)return Object.assign(mk(),JSON.parse(s))}catch(e){}return mk()};
+const sv=()=>{try{localStorage.setItem(K,JSON.stringify(D))}catch(e){}};
+const td=()=>new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+let D=ld(),tab='home',F={pt:'t',st:'t',pq:'',sq:'',sp:'',pd:td(),sd:td()};
+const R=v=>'R$ '+(+v||0).toFixed(2).replace('.',','),P=v=>(v*100).toFixed(1).replace('.',',')+'%';
+const dm=d=>d.slice(8)+'/'+d.slice(5,7);
+const ic=id=>{const x=D.ing.find(i=>i.id===id);return x&&x.q?x.p/x.q:0};
+const rc=k=>Object.entries(D.rec[k].i).reduce((s,[id,q])=>s+q*ic(id),0);
+const us=(p,k)=>p.id==='saco'?(k==='t'?0:(p.per[k]||0)/(D.rec[k].y||1)):(p.per[k]||0);
+const pu=k=>D.pk.reduce((s,p)=>s+us(p,k)*(p.q?p.p/p.q:0),0);
+const cost=k=>rc('m')/(D.rec.m.y||1)+(k==='t'?0:rc(k)/(D.rec[k].y||1))+pu(k);
+const mg=k=>D.price[k]-cost(k);
+const tools=()=>D.tools.reduce((s,t)=>s+t.v,0);
+const pq=k=>D.prod.filter(x=>x.k===k).reduce((s,x)=>s+x.q,0);
+const sq=k=>D.sales.filter(x=>x.k===k).reduce((s,x)=>s+x.q,0);
+const fat=()=>D.sales.reduce((s,x)=>s+x.q*x.p,0);
+const mac=()=>D.sales.reduce((s,x)=>s+x.q*(x.p-cost(x.k)),0);
+const num=(p,v,w)=>`<input type="number" inputmode="decimal" step="any" data-p="${p}" value="${v}"${w?' class="w"':''}>`;
+const bk=(u,m)=>m>0?Math.ceil(u/m):null;
+
+function home(){
+ const tot=KS.reduce((s,k)=>s+sq(k),0),T0=tools(),m=mac(),pc=T0?Math.min(1,Math.max(0,m/T0)):0;
+ const mx=Math.max(1,...KS.map(sq)),low=D.pk.filter(p=>p.s<=p.min);
+ return `<h1>🍫 Brownies</h1><p class="sub">Visão geral do negócio</p>
+ <div class="grid"><div class="k"><span>Faturamento</span><b>${R(fat())}</b></div><div class="k"><span>Margem acumulada</span><b>${R(m)}</b></div>
+ <div class="k"><span>Vendidos</span><b>${tot}</b></div><div class="k"><span>Resultado após ferramentas</span><b class="${m-T0>=0?'pos':'neg'}">${R(m-T0)}</b></div></div>
+ <div class="card"><div class="row"><b>Ferramentas recuperadas</b><span>${P(pc)}</span></div><div class="bar"><i style="width:${pc*100}%"></i></div><span class="sub">${R(Math.min(m,T0)>0?Math.min(m,T0):0)} de ${R(T0)}</span></div>
+ <h2>Quem vende mais?</h2><div class="card">${KS.map(k=>`<div class="row"><span style="width:92px">${T[k]}</span><div class="bar" style="flex:1"><i style="width:${sq(k)/mx*100}%"></i></div><b>${sq(k)}</b><span class="tag">${tot?Math.round(sq(k)/tot*100):0}%</span></div>`).join('')}</div>
+ <h2>Em estoque</h2><div class="grid">${KS.map(k=>`<div class="k"><span>${T[k]}</span><b>${pq(k)-sq(k)}</b></div>`).join('')}</div>
+ ${low.length?`<h2>Comprar embalagem</h2>${low.map(p=>`<div class="card alert">⚠️ ${p.n}: restam ${Math.floor(p.s)}</div>`).join('')}`:''}
+ <h2>Custo e margem</h2><div class="card"><table><tr><th></th><th>Custo</th><th>Preço</th><th>Margem</th></tr>${KS.map(k=>`<tr><td>${T[k]}</td><td>${R(cost(k))}</td><td>${R(D.price[k])}</td><td class="${mg(k)>=0?'pos':'neg'}">${R(mg(k))} (${D.price[k]?P(mg(k)/D.price[k]):'—'})</td></tr>`).join('')}</table></div>`;
+}
+function chips(pre){return `<div class="chips">${KS.map(k=>`<button class="chip ${F[pre]===k?'on':''}" data-ch="${pre}:${k}">${T[k]}</button>`).join('')}</div>`}
+function lanc(){
+ const h=[...D.prod.map(x=>({...x,a:'prod'})),...D.sales.map(x=>({...x,a:'sales'}))].sort((a,b)=>b.id-a.id).slice(0,15);
+ return `<h1>✍️ Lançar</h1><p class="sub">Registre o que produziu e o que vendeu</p>
+ <div class="card"><b>🔥 Produzi</b>${chips('pt')}<div class="row"><label>Quantidade</label><input type="number" inputmode="numeric" data-f="pq" value="${F.pq}" placeholder="16"></div><div class="row"><label>Data</label><input type="date" data-f="pd" value="${F.pd}" style="width:150px"></div>
+ <button class="btn" data-act="addp">Registrar produção</button><p class="sub">Desconta embalagens do estoque.</p></div>
+ <div class="card"><b>💵 Vendi</b>${chips('st')}<div class="row"><label>Quantidade</label><input type="number" inputmode="numeric" data-f="sq" value="${F.sq}" placeholder="1"></div>
+ <div class="row"><label>Preço unitário</label><input type="number" inputmode="decimal" step="any" data-f="sp" value="${F.sp}" placeholder="${D.price[F.st]}"></div><div class="row"><label>Data</label><input type="date" data-f="sd" value="${F.sd}" style="width:150px"></div>
+ <button class="btn alt" data-act="adds">Registrar venda</button></div>
+ <h2>Últimos lançamentos</h2>${h.length?h.map(x=>`<div class="card row"><span><span class="tag">${x.a==='prod'?'Produzi':'Vendi'}</span> ${x.q}× ${T[x.k]}${x.a==='sales'?' · '+R(x.q*x.p):''}<br><span class="sub">${dm(x.d)}</span></span><button class="x" data-del="${x.a}:${x.id}">✕</button></div>`).join(''):'<p class="sub">Nada lançado ainda.</p>'}`;
+}
+function est(){
+ return `<h1>📦 Estoque</h1><p class="sub">Produzidos − vendidos</p>
+ <div class="grid">${KS.map(k=>`<div class="k"><span>${T[k]}</span><b>${pq(k)-sq(k)}</b><span>${pq(k)} prod. · ${sq(k)} vend.</span></div>`).join('')}</div>
+ <h2>Embalagens</h2>${D.pk.map((p,i)=>{const lw=p.s<=p.min;return `<div class="card ${lw?'alert':''}"><div class="row"><b>${p.n}</b><b class="${lw?'neg':''}">${Math.round(p.s*10)/10}</b></div>${lw?'<div class="neg" style="font-size:13px">⚠️ Hora de comprar</div>':''}
+ <div class="row"><label>Alertar quando ≤</label>${num('pk.'+i+'.min',p.min)}</div>
+ <div class="row"><label>Corrigir estoque</label>${num('pk.'+i+'.s',Math.round(p.s*10)/10)}</div>
+ <div class="row"><input type="number" inputmode="numeric" id="buy_${i}" placeholder="Comprei (qtd)" style="flex:1;width:auto"><button class="btn s" data-buy="${i}">+ Adicionar</button></div></div>`}).join('')}`;
+}
+function cust(){
+ const T0=tools(),ms=KS.reduce((s,k)=>s+(+D.mix[k]||0),0)||1,wm=KS.reduce((s,k)=>s+(D.mix[k]||0)*mg(k),0)/ms,tu=bk(T0,wm);
+ return `<h1>💰 Custos</h1><p class="sub">Atualize os preços e tudo se recalcula</p>
+ <h2>Resultado por produto</h2><div class="card"><table><tr><th></th><th>Massa</th><th>Recheio</th><th>Emb.</th><th>Custo</th></tr>${KS.map(k=>`<tr><td>${T[k]}</td><td>${R(rc('m')/(D.rec.m.y||1))}</td><td>${R(k==='t'?0:rc(k)/(D.rec[k].y||1))}</td><td>${R(pu(k))}</td><td><b>${R(cost(k))}</b></td></tr>`).join('')}</table></div>
+ <h2>Preço de venda</h2><div class="card">${KS.map(k=>`<div class="row"><label>${T[k]} <span class="sub">margem ${R(mg(k))}</span></label>${num('price.'+k,D.price[k])}</div>`).join('')}</div>
+ <h2>Ponto de recuperação das ferramentas</h2><div class="card"><p class="sub">Investimento: ${R(T0)} (sem custos fixos, é o ponto de equilíbrio)</p>
+ ${KS.map(k=>{const u=bk(T0,mg(k));return `<div class="row"><span>${T[k]}</span><b>${u===null?'—':u+' un.'}</b></div>`}).join('')}
+ <hr style="border:0;border-top:1px solid var(--bd)"><b>Mix de vendas (%)</b>${KS.map(k=>`<div class="row"><label>${T[k]}</label>${num('mix.'+k,D.mix[k])}</div>`).join('')}
+ <div class="row"><span>Combinado</span><b>${tu===null?'—':tu+' un.'}</b></div></div>
+ <h2>Insumos</h2><div class="card">${D.ing.map((x,i)=>`<div style="margin-bottom:10px"><b>${x.n}</b> <span class="tag">${R(x.q?x.p/x.q:0)}/${x.u}</span><div class="row"><label>Preço pago (R$)</label>${num('ing.'+i+'.p',x.p)}</div><div class="row"><label>Quantidade (${x.u})</label>${num('ing.'+i+'.q',x.q)}</div></div>`).join('')}</div>
+ <h2>Receitas</h2>${[['m','Massa'],['n','Recheio Ninho'],['b','Recheio Brigadeiro']].map(([k,nm])=>`<details class="card"><summary>${nm} · ${R(rc(k))}</summary><div class="row"><label>Rendimento (unidades)</label>${num('rec.'+k+'.y',D.rec[k].y)}</div>${D.ing.map(x=>`<div class="row"><label>${x.n} (${x.u})</label>${num('rec.'+k+'.i.'+x.id,D.rec[k].i[x.id]||0)}</div>`).join('')}</details>`).join('')}
+ <h2>Embalagens (preços)</h2><div class="card">${D.pk.map((p,i)=>`<b>${p.n}</b> <span class="tag">${R(p.q?p.p/p.q:0)}/un</span><div class="row"><label>Preço pago</label>${num('pk.'+i+'.p',p.p)}</div><div class="row"><label>Quantidade</label>${num('pk.'+i+'.q',p.q)}</div>${p.id==='saco'?`<div class="row"><label>Sacos por fornada (recheados)</label>${num('pk.'+i+'.per.n',p.per.n)}</div>`:''}`).join('<hr style="border:0;border-top:1px solid var(--bd)">')}</div>
+ <h2>Ferramentas</h2><div class="card">${D.tools.map((t,i)=>`<div class="row"><label>${t.n}</label>${num('tools.'+i+'.v',t.v)}</div>`).join('')}</div>
+ <h2>Backup</h2><div class="card"><p class="sub">Os dados ficam só neste aparelho/navegador. Copie o backup de vez em quando.</p><textarea id="bk"></textarea><div class="row"><button class="btn s" data-act="exp">Exportar</button><button class="btn s alt" data-act="imp">Importar</button></div></div>`;
+}
+const V={home,lanc,est,cust};
+function render(){
+ const y=scrollY;$('#app').innerHTML=V[tab]();
+ $('#nav').innerHTML=[['home','🏠','Início'],['lanc','✍️','Lançar'],['est','📦','Estoque'],['cust','💰','Custos']].map(a=>`<button class="${tab===a[0]?'on':''}" data-tab="${a[0]}"><span>${a[1]}</span>${a[2]}</button>`).join('');
+ scrollTo(0,y);
+}
+const $=s=>document.querySelector(s);
+function setp(path,v){const a=path.split('.');let o=D;for(let i=0;i<a.length-1;i++)o=o[a[i]];o[a[a.length-1]]=v}
+function useP(k,q,sign){D.pk.forEach(p=>{p.s-=sign*q*us(p,k)})}
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.p){setp(t.dataset.p,parseFloat(t.value)||0);sv();render()}});
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset.f)F[t.dataset.f]=t.value});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.tab){tab=d.tab;render();scrollTo(0,0);return}
+ if(d.ch){const[a,c]=d.ch.split(':');F[a]=c;render();return}
+ if(d.act==='addp'){const q=parseInt(F.pq);if(!q||q<1)return;D.prod.push({id:Date.now(),d:F.pd||td(),k:F.pt,q});useP(F.pt,q,1);F.pq='';}
+ else if(d.act==='adds'){const q=parseInt(F.sq);if(!q||q<1)return;const p=F.sp!==''?parseFloat(F.sp):D.price[F.st];D.sales.push({id:Date.now(),d:F.sd||td(),k:F.st,q,p:p||0});F.sq='';F.sp='';}
+ else if(d.del){const[a,id]=d.del.split(':');const x=D[a].find(r=>String(r.id)===id);if(a==='prod'&&x)useP(x.k,x.q,-1);D[a]=D[a].filter(r=>String(r.id)!==id)}
+ else if(d.buy!==undefined){const el=document.getElementById('buy_'+d.buy),v=parseFloat(el.value);if(!v)return;D.pk[d.buy].s+=v}
+ else if(d.act==='exp'){const s=JSON.stringify(D);$('#bk').value=s;try{navigator.clipboard.writeText(s)}catch(x){}$('#bk').select();return}
+ else if(d.act==='imp'){try{const o=JSON.parse($('#bk').value);D=Object.assign(mk(),o)}catch(x){$('#bk').value='Backup inválido';return}}
+ else return;
+ sv();render();
+});
+render();
+</script>
+</body>
+</html>
